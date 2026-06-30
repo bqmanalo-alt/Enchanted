@@ -1,0 +1,83 @@
+
+ body {
+
+  background-image: url("theme_background.gif");
+
+  background-repeat: repeat;
+
+  margin-left: 10%;
+
+  margin-right: 10%;
+
+ }
+
+ #container {
+
+  border: 3px white;
+
+  background-color: white;
+
+  border-radius: 15px;
+
+  padding: 10px;
+
+ }
+
+ #header {
+
+  border: 4px white;
+
+  background-color: #A8F0F0;
+
+  border-radius: 15px;
+
+  padding: 10px;
+
+  text-align: right;
+
+ }
+
+ .entry {
+
+  border: 4px #96e5e5;
+
+  background-color: #C2E9E9;
+
+  border-radius: 15px;
+
+  padding: 5px;
+
+  margin-top: 10px;
+
+ }
+
+ .entry img {
+
+  float: right;
+
+  margin: 0 0 5px 10px;
+
+ }
+
+ .entry h2 {
+
+  text-align: left;
+
+ }
+
+ .entry p {
+
+  text-align: justify;
+
+ }
+
+ .spacer {
+
+  clear: right;
+
+ }
+
+ .date {
+
+  color: blue;
+ }

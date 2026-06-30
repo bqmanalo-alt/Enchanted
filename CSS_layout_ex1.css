@@ -1,0 +1,20 @@
+
+#container {
+	border: 4px white;
+}
+
+.date{
+	border: 2px white;
+}
+
+.entry {
+	border: 3px #e8fbfb;
+}
+
+#header {
+	border: 3px white;
+}
+
+#header h2 {
+	border: 4px white;
+}
